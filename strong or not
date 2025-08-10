@@ -1,0 +1,24 @@
+//strong or not.
+#include<stdio.h>
+int  main()
+{
+    int n,i,rem=0,c,sum=0;
+    printf("enter :");   //145=1!+4!+5!= 145
+    scanf("%d",&n);
+    c=n;
+    while(n>0)
+    {
+        int fact=1;
+        rem=n%10;
+        for(i=rem;i>=1;i--){
+        fact=fact*i;
+        }
+        sum=sum+fact;
+        n=n/10;
+    }
+    if(c == sum)
+      printf("strong");
+    else
+      printf("not strong");  
+    return 0;
+}

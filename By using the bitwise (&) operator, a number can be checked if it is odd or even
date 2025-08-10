@@ -1,0 +1,16 @@
+//Method 1: By using the bitwise (&) operator, a number can be checked if it is odd or even.
+#include<stdio.h>
+#include<conio.h>
+int main()
+{
+    int a;
+    printf("enter a:");
+    scanf("%d",&a);
+    if(!(a&2))
+    {
+        printf("odd");
+    }else{
+    printf("even\n");
+    }
+    return 0;
+}
